@@ -1,0 +1,11 @@
+{
+  "name": "oliver",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Finds words left alone on the last line of a paragraph, on every page of a website, at 7 common screen sizes.",
+  "engines": { "node": ">=22" },
+  "scripts": { "setup": "playwright-core install chromium", "test": "node test.js" },
+  "dependencies": { "playwright-core": "1.55.0" }
+}
